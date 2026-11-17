@@ -34,6 +34,11 @@ profile. A phone viewport with click and wheel input does not establish native
 touch behaviour. If a component fixture lacks destination pages, distinguish
 selecting the correct link from completing the task on its destination.
 
+For time-dependent interfaces, record observation delays and any ordinary pause
+used where relevant. Distinguish inspecting a paused state from exercising live
+interaction; agent/controller waiting alone does not establish poor pacing or
+human difficulty.
+
 The planner may inspect implementation and expected paths. Record predicted
 learnability problems separately from the neutral participant brief. Do not give
 the participant maintainer checklists or answers hidden in fixture instructions.

@@ -72,5 +72,9 @@ participant grounds commentary in rendered state. Its
 [repeatable scenario](scenarios/visual-commentary.md) includes an original tiny
 fixture and separate maintainer expectations.
 
+The [MathMates canvas trial](mathmates-trial-2026-11-17.md) applies the visual
+delegation loop to a real game, verifies one scoring action and pause/recovery,
+and separates observer/controller timing from claims about human difficulty.
+
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

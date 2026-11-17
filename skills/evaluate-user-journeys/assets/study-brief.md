@@ -13,6 +13,7 @@ with actual values; omit fields that do not matter to the task.
 | Success and preservation | Observable result and what must remain intact |
 | Coverage | Selected journey, format variants and relevant recovery or resume path |
 | Environment | Revision, running build, browser/controller and workspace |
+| Input and fixture fidelity | Actual pointer, keyboard or gesture input; emulation versus hardware; example data and absent destination pages |
 | Evidence location | Authorized path and handling of sensitive data |
 | Permitted effects | Writes, destinations and actions already authorized |
 | Stop conditions | Task budget, repeated failure limit and unexpected effects |

@@ -42,8 +42,10 @@ development check, not a controlled estimate of skill effectiveness.
 The [initial maintainer checks](initial-checks-2026-11-17.md) record structural
 and fixture execution checks. The [Plucked native-app trial](plucked-trial-2026-11-17.md)
 records a fresh participant's visual attempt, setup interventions, partial
-outcomes and resulting protocol clarifications. The synthetic Parcel Desk trial
-remains unexecuted.
+outcomes and resulting protocol clarifications. The [Mangrove menu trial](mangrove-trial-2026-11-17.md)
+records desktop and emulated-mobile attempts, discovery friction, an incomplete
+keyboard goal and separate diagnosis. The synthetic Parcel Desk trial remains
+unexecuted.
 
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

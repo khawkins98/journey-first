@@ -24,6 +24,11 @@ state or narrow the task and record the coverage gap. Do not send a participant
 through an impossible task merely to satisfy the brief. Keep setup checks separate
 from rehearsing the expected navigation with the participant.
 
+When testing responsive interfaces, record actual input as well as the device
+profile. A phone viewport with click and wheel input does not establish native
+touch behaviour. If a component fixture lacks destination pages, distinguish
+selecting the correct link from completing the task on its destination.
+
 The planner may inspect implementation and expected paths. Record predicted
 learnability problems separately from the neutral participant brief. Do not give
 the participant maintainer checklists or answers hidden in fixture instructions.
@@ -65,6 +70,11 @@ failure a product defect without checking.
 Check that a failed action used the controller's supported mechanism before
 assigning a cause. Record procedural mistakes; a later corrected attempt is
 follow-up evidence, not a replacement for the original action.
+
+During diagnostic reruns, inspect current focus and the allowed destination before
+activating a link after a keyboard sequence. Changed menu state can make a formerly
+expected target stale. Preserve any procedural deviation separately from product
+evidence. An incomplete sampled route is not proof that all routes are blocked.
 
 Inspect the relevant pipeline before attributing responsibility: input, extracted
 or converted data, stored state, app representation and final output. For example,

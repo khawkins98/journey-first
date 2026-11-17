@@ -1,0 +1,45 @@
+# Evaluate the skill
+
+Keep syntax checks, informed reviews, fresh participant trials and human sessions
+distinct. A clean skill package does not establish that it improves evaluation.
+
+## First trial
+
+Use a disposable copy of [Parcel Desk](fixtures/parcel-desk/index.html), an original
+synthetic app with no external dependencies or real deliveries. The trial is
+proposed, not yet an independent behavioural result.
+
+1. Copy the fixture folder outside the checkout or into ignored `.eval-work/`.
+2. Serve the copy with Python, for example
+   `python3 -m http.server 8765 --bind 127.0.0.1 --directory /absolute/path/to/copy`.
+   Select an unused port and stop the server afterward.
+3. Give a coordinating agent the skill and [scenario](scenarios/parcel-desk.md).
+   It can brief a fresh visual participant with the neutral task and allowed facts.
+   Withhold the [maintainer inspection](maintainer/parcel-desk.md) from that participant.
+4. Preserve the first attempt and inspect findings against the actual app. Allow
+   diagnosis after the visual record is frozen. Keep this trial review-only.
+5. Record model/controller, fixture revision, evidence paths, assistance and actual
+   outcomes. Inspect the downloaded file if the participant claims export success.
+
+If fresh agent contexts are unavailable, conduct an informed maintainer smoke
+check and label it as such. Do not claim independence merely because the role
+prompt says “new user.”
+
+## Then apply it to a real journey
+
+Select an application and task with authorization to access its data and perform
+the agreed actions. Use its existing journey briefs and controller. Keep real
+evidence in that application's authorized workspace, not this reusable repository.
+Store only a sanitized execution summary here when appropriate.
+
+For an initial trial, compare the skill's report with what can be independently
+reproduced. Record useful discoveries, unsupported claims, missed outcomes,
+unnecessary interventions and whether the task remained within scope. This is a
+development check, not a controlled estimate of skill effectiveness.
+
+## Execution records
+
+No independent visual trial has been completed for this initial draft. Maintainer
+structural and fixture checks are recorded in the draft PR. Add dated execution
+records after runs, preserving their conditions and limitations. Do not replace
+the original failed attempt with the transcript of a successful retest.

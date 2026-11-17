@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journey First"
+  short_description: "Review journeys and verify observed UX problems"
+  default_prompt: "Use $evaluate-user-journeys to review a user task, test the visible interface and report verified findings within the agreed scope."

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Parcel Desk</title>
+  <style>
+    :root { font: 17px/1.5 system-ui, sans-serif; color: #20303b; background: #f1f4f6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { background: white; border-bottom: 1px solid #ccd4da; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+    header a { font-size: 1.25rem; font-weight: 700; color: inherit; }
+    main { max-width: 48rem; margin: 2rem auto; padding: 2rem; background: white; border-radius: .7rem; }
+    h1 { margin-top: 0; line-height: 1.2; }
+    label { display: block; margin-top: 1.2rem; font-weight: 600; }
+    input, textarea { display: block; width: 100%; font: inherit; padding: .6rem; border: 1px solid #8b9aa6; border-radius: .3rem; margin-top: .3rem; }
+    button { font: inherit; padding: .55rem 1rem; border: 1px solid #627988; border-radius: .35rem; background: #fff; color: #20303b; cursor: pointer; }
+    button.primary { background: #205dad; color: white; border-color: #205dad; }
+    .actions { display: flex; gap: .8rem; flex-wrap: wrap; margin-top: 1.8rem; }
+    .notice { padding: 1rem; background: #edf5ff; border-left: .3rem solid #205dad; }
+    .error { background: #fff1ef; border-left-color: #b53428; }
+    .card { border: 1px solid #ccd4da; border-radius: .35rem; padding: 1rem; margin-top: 1.5rem; }
+    .quiet { font-size: .85rem; margin-top: 1rem; }
+    dt { font-weight: 600; margin-top: 1rem; }
+    dd { margin-left: 0; white-space: pre-wrap; }
+    :focus-visible { outline: 3px solid #b95b00; outline-offset: 3px; }
+    @media (max-width: 600px) { main { margin: 1rem; padding: 1.2rem; } header { padding: 1rem; } }
+  </style>
+</head>
+<body>
+  <header><a href="#home">Parcel Desk</a><span>Local practice workspace</span></header>
+  <main id="app"></main>
+  <script>
+    'use strict';
+    const app = document.querySelector('#app');
+    const storageKey = 'journey-first-parcel-desk-v1';
+    let draft = {};
+    function readSaved() {
+      try { return JSON.parse(localStorage.getItem(storageKey) || 'null'); }
+      catch { return null; }
+    }
+    function escapeText(value) {
+      return String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+    function showHome() {
+      const saved = readSaved();
+      app.innerHTML = `<h1>Your parcels</h1><p>Prepare a record for your dispatch team.</p>
+        <button class="primary" id="new">New parcel</button>
+        ${saved ? `<section class="card"><h2>Saved parcel</h2><p>${escapeText(saved.recipient || 'Untitled parcel')}</p><button id="resume">Continue</button></section>` : ''}`;
+      document.querySelector('#new').onclick = () => { draft = {}; location.hash = 'details'; };
+      if (saved) document.querySelector('#resume').onclick = () => { draft = saved; location.hash = 'details'; };
+    }
+    function collect() { return Object.fromEntries(new FormData(document.querySelector('form'))); }
+    function saveProgress() {
+      const {contents, ...saved} = draft;
+      localStorage.setItem(storageKey, JSON.stringify(saved));
+    }
+    function showDetails() {
+      app.innerHTML = `<h1>Parcel details</h1><p>Enter the details supplied by your team.</p>
+        <form><label for="recipient">Recipient</label><input id="recipient" name="recipient" required>
+        <label for="address">Delivery address</label><textarea id="address" name="address" required rows="3"></textarea>
+        <label for="reference">Delivery reference</label><input id="reference" name="reference" required>
+        <label for="contents">Contents</label><input id="contents" name="contents" required>
+        <label for="weight">Weight in kg</label><input id="weight" name="weight" type="number" min="0.01" step="0.01" required>
+        <div class="actions"><button type="button" id="save">Save progress</button><button class="primary" type="submit">Prepare</button></div>
+        <p id="message" role="status"></p></form>`;
+      for (const [key,value] of Object.entries(draft)) {
+        const field = document.querySelector('form').elements.namedItem(key);
+        if (field) field.value = value;
+      }
+      document.querySelector('#save').onclick = () => { draft = collect(); saveProgress(); document.querySelector('#message').textContent = 'Progress saved. You can come back later.'; };
+      document.querySelector('form').onsubmit = event => {
+        event.preventDefault(); draft = collect(); saveProgress();
+        location.hash = /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(draft.reference) ? 'review' : 'problem';
+      };
+    }
+    function showProblem() {
+      app.innerHTML = `<h1>Could not prepare record</h1><p class="notice error" role="alert">Delivery reference must contain lowercase letters, numbers and single hyphens.</p><p>Your saved parcel is available from home.</p><div class="actions"><a href="#home">Home</a></div>`;
+    }
+    function showReview() {
+      app.innerHTML = `<h1>Ready for dispatch</h1><p>Review the parcel before exporting its record.</p><dl>
+        ${['recipient','address','reference','contents','weight'].map(key => `<dt>${key[0].toUpperCase()+key.slice(1)}</dt><dd>${escapeText(draft[key])}</dd>`).join('')}
+        </dl><button class="primary" id="export">Export record</button><p class="quiet"><a href="#details">Edit details</a></p><p id="message" role="status"></p>`;
+      document.querySelector('#export').onclick = () => {
+        const {address, ...record} = draft;
+        const url = URL.createObjectURL(new Blob([JSON.stringify(record,null,2)], {type:'application/json'}));
+        const link = document.createElement('a'); link.href = url; link.download = 'parcel-record.json'; link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        document.querySelector('#message').textContent = 'Complete. Your dispatch record has been exported.';
+      };
+    }
+    function render() {
+      const route = location.hash.slice(1);
+      if (route === 'details') showDetails();
+      else if (route === 'problem') showProblem();
+      else if (route === 'review') showReview();
+      else showHome();
+    }
+    addEventListener('hashchange', render);
+    render();
+  </script>
+</body>
+</html>

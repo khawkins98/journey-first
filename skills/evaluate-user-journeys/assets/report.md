@@ -1,0 +1,24 @@
+# Evaluation report
+
+## Scope and evidence
+
+Identify the task, revision, running environment, study record and permitted effects.
+State which methods were used and whether the participant context was fresh.
+
+## Outcomes
+
+| Attempt | Goal | Unassisted end state | Assistance | Final observed outcome | Evidence |
+| --- | --- | --- | --- | --- | --- |
+
+## Findings and changes
+
+Link stable finding identifiers. Prioritize task impact and separate observations,
+causal diagnosis and proposals. State what changed only if implementation was in
+scope. Preserve unresolved causes and rejected hypotheses.
+
+## Verification and next steps
+
+Record retest conditions, checks run, actual deliverables inspected, coverage gaps
+and residual uncertainty. Distinguish implementer checks from independent retests.
+Do not report agent success as a human success rate. Suggest human validation when
+the decision depends on how intended users understand or learn the product.

@@ -10,6 +10,6 @@ Give each finding a stable identifier and reference the study setup.
 | Assistance | None, setup intervention, hint or changed environment |
 | Reproduction | Steps, conditions and observed result, or not reproduced |
 | Diagnosis | Responsible layer and supporting evidence, or cause unresolved |
-| Disposition | Confirmed repair, supported design proposal, setup issue or unresolved hypothesis |
+| Disposition | Confirmed product defect, supported design proposal, setup issue or unresolved hypothesis |
 | Change and retest | Fix, original task conditions, independence and observed outcome |
 | Limits | Unattempted coverage and uncertainty |

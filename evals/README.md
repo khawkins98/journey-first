@@ -66,6 +66,11 @@ The [PDF Signal Check trial](pdf-signal-trial-2026-11-17.md) checks diagnostic
 evidence and recipient actionability. It records three tracked product findings
 and a conditional semantic-completeness check for exported handoffs.
 
+The [PDF repair and recipient retest](pdf-handoff-retest-2026-11-17.md) closes the
+confirmed evidence-loss finding with a focused product repair and a fresh
+artifact-only recipient. It records the changed application base, successful
+sequence recovery, independent code review and limits of that evidence.
+
 The [visual commentary delegation check](visual-commentary-2026-11-17.md) tests
 whether a coordinator forwards screenshot-viewing instructions and a fresh
 participant grounds commentary in rendered state. Its
@@ -87,3 +92,11 @@ It distinguishes revised task clarity from evidence about the recovery cue.
 
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.
+
+## Current decision
+
+The skill has found a confirmed useful defect and supported a repair and recipient
+retest. Finish the initial guidance without more protocol expansion. The next
+useful calibration is an intended editor using the revised handoff, rather than
+another unrelated repository trial. Human validation and controlled comparisons
+remain proposed, not completed or implied by agent success.

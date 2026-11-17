@@ -10,10 +10,9 @@ cognitive walkthroughs and visual agent sessions into a repeatable process.
 The foundations belong to their authors. This project contributes the evaluation
 protocol, agent briefings and evidence templates. See the [sources](SOURCES.md).
 
-## Try the draft
+## Use the skill
 
-The initial skill is being developed on `feat/evaluate-user-journeys`. From its
-checkout, ask your agent:
+From a checkout, ask your agent:
 
 > Use the evaluate-user-journeys skill at
 > skills/evaluate-user-journeys/SKILL.md to review the checkout flow in my app.
@@ -46,9 +45,10 @@ existing controller and respect its instructions and the user's authorization.
 
 Agent sessions establish what happened in those sessions. Their narration suggests
 possible user difficulties; it does not establish human feelings, comprehension
-or success rates. The initial release is a draft, with no claim of general
-effectiveness. The [evaluation index](evals/README.md) distinguishes completed
-checks from proposed dogfooding.
+or success rates. The skill has been exercised on several applications, including a confirmed
+export defect followed by a [repair and fresh recipient retest](evals/pdf-handoff-retest-2026-11-17.md). This is evidence
+of practical use, not general effectiveness. The [evaluation index](evals/README.md)
+distinguishes completed checks from proposed dogfooding.
 
 ## Develop and dogfood
 

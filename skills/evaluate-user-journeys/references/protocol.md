@@ -90,6 +90,9 @@ observations in those images, and identify accessibility-only observations as su
 
 Use screenshots to observe layout and feedback. Accessibility labels can support
 interaction, but hidden DOM state and backend access must not provide task answers.
+After an intercepted/covered-control action, inspect the foreground layer before
+choosing another background reference. Reference availability is not proof of
+current visual reachability; preserve any unsuccessful recovery.
 Record the controller and whether visual evidence was actually inspected. If a
 controller cannot operate a native dialog, treat that as an automation boundary
 until reproduced as a product issue.

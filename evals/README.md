@@ -76,5 +76,10 @@ The [MathMates canvas trial](mathmates-trial-2026-11-17.md) applies the visual
 delegation loop to a real game, verifies one scoring action and pause/recovery,
 and separates observer/controller timing from claims about human difficulty.
 
+The [syndicated search trials](syndicated-search-trial-2026-11-17.md) separate
+captured-response limits, informed mobile recovery and a partial fresh live-backed
+attempt. They inform a narrow covered-control recovery cue, without turning
+automation interception into a product defect.
+
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

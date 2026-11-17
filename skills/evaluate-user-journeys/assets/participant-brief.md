@@ -17,6 +17,12 @@ controls, suspected defects, maintainer checklists or implementation discussions
 > can help you operate controls, but must not replace the screen as evidence for
 > visual claims. Avoid a screenshot quota or commentary on every unchanged click.
 >
+> If a menu, dialog or overlay blocks an action, inspect the current image and
+> foreground layer before trying another background control. An accessibility
+> reference may still name a covered or offscreen control; it does not establish
+> that the control is currently reachable. Use ordinary permitted recovery and
+> retain any failure rather than forcing completion.
+>
 > If images cannot be captured or viewed, report the boundary. Label any permitted
 > text/accessibility-only continuation as nonvisual rather than a visual walkthrough.
 >

@@ -4,6 +4,10 @@ Study identifier and setup reference:
 
 Participant context: fresh, implementation-informed or repeat.
 
+Identify the participant brief used. For visual observations, the evidence field
+names an image actually viewed, not merely captured. Mark text/accessibility-only
+observations explicitly; no fixed image count is required.
+
 | Step | Expectation | Visible action | Actual result | Evidence | Intervention |
 | --- | --- | --- | --- | --- | --- |
 

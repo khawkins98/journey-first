@@ -66,5 +66,11 @@ The [PDF Signal Check trial](pdf-signal-trial-2026-11-17.md) checks diagnostic
 evidence and recipient actionability. It records three tracked product findings
 and a conditional semantic-completeness check for exported handoffs.
 
+The [visual commentary delegation check](visual-commentary-2026-11-17.md) tests
+whether a coordinator forwards screenshot-viewing instructions and a fresh
+participant grounds commentary in rendered state. Its
+[repeatable scenario](scenarios/visual-commentary.md) includes an original tiny
+fixture and separate maintainer expectations.
+
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

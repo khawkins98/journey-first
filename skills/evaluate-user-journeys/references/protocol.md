@@ -77,11 +77,25 @@ Start the participant at the agreed entry point. Supply legitimate task knowledg
 and authenticated access as setup, without placing credentials in evidence. Do not
 coach navigation. A participant can use help available in the product; record it.
 
+For delegated visual work, include the screenshot/view/commentary loop in the
+actual participant briefing, not just the coordinator's plan. Preserve the brief
+sent with the evidence, excluding credentials. The participant should view images
+at entry, meaningful transitions and unexpected results, ground its short
+observations in those images, and identify accessibility-only observations as such.
+
 Use screenshots to observe layout and feedback. Accessibility labels can support
 interaction, but hidden DOM state and backend access must not provide task answers.
 Record the controller and whether visual evidence was actually inspected. If a
 controller cannot operate a native dialog, treat that as an automation boundary
 until reproduced as a product issue.
+
+A returned image can be inspected directly; a saved path needs an image viewer.
+Capture success alone does not establish that the participant saw it. Check that
+the notes identify viewed images and describe the corresponding visible state.
+Inspect material captures yourself before accepting visual findings. If a capture
+precedes animation settling, obtain the resulting state before treating an
+unchanged image as a failed action. Do not coach the participant toward expected
+controls while making this evidence check.
 
 If browser chrome or a native chooser is unavailable, preserve that boundary.
 Within the existing authorization, a labelled technical launch of the product's

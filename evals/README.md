@@ -49,7 +49,13 @@ unexecuted.
 
 The [Pinment persistence and handoff trial](pinment-trial-2026-11-17.md) records
 draft recovery, isolated recipient reconstruction and actual returned-artifact
-checks, with explicit technical and task assistance. No product issue was justified.
+checks, with explicit technical and task assistance. No product issue was justified
+in that initial trial.
+
+The [revised-guidance Pinment application](pinment-revised-2026-11-17.md) uses a
+fresh coordinator with an outcome-level brief and no earlier procedure. It records
+a complete setup-assisted return loop, independent artifact checks and a separately
+reproduced reply-author finding tracked in Pinment.
 
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

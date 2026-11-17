@@ -57,5 +57,10 @@ fresh coordinator with an outcome-level brief and no earlier procedure. It recor
 a complete setup-assisted return loop, independent artifact checks and a separately
 reproduced reply-author finding tracked in Pinment.
 
+The [Block Wrap Printer trial](block-wrap-trial-2026-11-17.md) adds dimension
+planning and actual PDF inspection. It preserves a nonvisual first attempt,
+assisted visual continuation and unresolved paper-selection behaviour, and informs
+an explicit screenshot preflight for visual work.
+
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

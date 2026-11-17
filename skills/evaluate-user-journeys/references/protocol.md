@@ -18,7 +18,12 @@ decisions or unrelated records. Avoid filling unknown rights, approvals or busin
 facts with plausible inventions.
 
 Before handoff, verify that the intended instance is still running and its starting
-surface is reachable. Check whether the fixture and permitted actions can support
+surface is reachable. For a visual trial, capture and inspect a starting screenshot
+before dispatch; a readable accessibility tree alone does not establish visual
+access. If capture fails, use a documented available fallback or label the attempt
+nonvisual and report its narrower coverage.
+
+Check whether the fixture and permitted actions can support
 the selected goal. If a prerequisite is excluded, prepare an authorized simulated
 state or narrow the task and record the coverage gap. Do not send a participant
 through an impossible task merely to satisfy the brief. Keep setup checks separate

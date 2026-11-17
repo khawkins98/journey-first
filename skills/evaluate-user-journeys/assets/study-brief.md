@@ -9,7 +9,7 @@ with actual values; omit fields that do not matter to the task.
 | User and legitimate knowledge | Domain familiarity and facts supplied by the team |
 | Goal | Outcome, rather than a sequence of controls |
 | Starting state | Entry point, fixture, prior work and prerequisites |
-| Handoff preflight | Target instance is live and reachable; fixture and permitted actions support the chosen goal, or coverage is narrowed |
+| Handoff preflight | Target is live; starting screenshot inspected for visual work; fixture and permitted actions support the goal, or coverage is narrowed |
 | Success and preservation | Observable result and what must remain intact |
 | Coverage | Selected journey, format variants and relevant recovery or resume path |
 | Environment | Revision, running build, browser/controller and workspace |

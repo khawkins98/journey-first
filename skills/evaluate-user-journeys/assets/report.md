@@ -1,5 +1,10 @@
 # Evaluation report
 
+For a small trial, combine findings and the report in one document. Record setup
+once, link the original session notes, and use short prose entries for observations,
+diagnosis and limits. The fields below are a checklist, not a requirement to repeat
+metadata or create a separate file for each template.
+
 ## Scope and evidence
 
 Identify the task, revision, running environment, study record and permitted effects.

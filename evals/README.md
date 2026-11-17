@@ -39,8 +39,11 @@ development check, not a controlled estimate of skill effectiveness.
 
 ## Execution records
 
-No independent visual trial has been completed for this initial draft. The
-[initial maintainer checks](initial-checks-2026-11-17.md) record structural and
-fixture execution checks. Add dated execution
-records after runs, preserving their conditions and limitations. Do not replace
+The [initial maintainer checks](initial-checks-2026-11-17.md) record structural
+and fixture execution checks. The [Plucked native-app trial](plucked-trial-2026-11-17.md)
+records a fresh participant's visual attempt, setup interventions, partial
+outcomes and resulting protocol clarifications. The synthetic Parcel Desk trial
+remains unexecuted.
+
+Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

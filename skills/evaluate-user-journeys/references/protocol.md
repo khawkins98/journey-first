@@ -17,6 +17,13 @@ inspected output are separate states. Identify what must survive, such as prior
 decisions or unrelated records. Avoid filling unknown rights, approvals or business
 facts with plausible inventions.
 
+Before handoff, verify that the intended instance is still running and its starting
+surface is reachable. Check whether the fixture and permitted actions can support
+the selected goal. If a prerequisite is excluded, prepare an authorized simulated
+state or narrow the task and record the coverage gap. Do not send a participant
+through an impossible task merely to satisfy the brief. Keep setup checks separate
+from rehearsing the expected navigation with the participant.
+
 The planner may inspect implementation and expected paths. Record predicted
 learnability problems separately from the neutral participant brief. Do not give
 the participant maintainer checklists or answers hidden in fixture instructions.
@@ -55,6 +62,9 @@ Freeze the session evidence. A reviewer with access to code and diagnostic
 artifacts can now reproduce material findings. Separate product behaviour, setup
 failure, automation limitation and untested hypothesis. Do not call an automation
 failure a product defect without checking.
+Check that a failed action used the controller's supported mechanism before
+assigning a cause. Record procedural mistakes; a later corrected attempt is
+follow-up evidence, not a replacement for the original action.
 
 Inspect the relevant pipeline before attributing responsibility: input, extracted
 or converted data, stored state, app representation and final output. For example,

@@ -39,7 +39,8 @@ development check, not a controlled estimate of skill effectiveness.
 
 ## Execution records
 
-No independent visual trial has been completed for this initial draft. Maintainer
-structural and fixture checks are recorded in the draft PR. Add dated execution
+No independent visual trial has been completed for this initial draft. The
+[initial maintainer checks](initial-checks-2026-11-17.md) record structural and
+fixture execution checks. Add dated execution
 records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

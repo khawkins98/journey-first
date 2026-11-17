@@ -26,6 +26,7 @@ third-party legal text and syntax where exact characters matter.
 1. Run `python3 scripts/check.py` for local links, required skill assets, notices
    and basic discovery fields. This uses only the Python standard library and does
    not validate all YAML or prove behavioural quality.
+   The pull-request workflow runs the same structural check without dependencies.
 2. Run your agent platform's skill validator when available and record the tool
    used. Check that the description selects journey evaluation without pulling
    ordinary implementation work into scope.

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Review Desk</title>
+<style>body{margin:0;background:#f3f5f7;color:#243442;font:18px/1.5 system-ui,sans-serif}main{max-width:850px;margin:40px auto;padding:24px}h1{margin-top:0}canvas{display:block;width:100%;height:auto;background:white;border:1px solid #c7d1dc;border-radius:10px}nav{display:flex;gap:16px;margin-top:22px}button{font:inherit;padding:12px 20px;border:1px solid #54748d;border-radius:6px;background:white;color:#153c5c;cursor:pointer}button:first-child{background:#195f9d;color:white}button:focus-visible{outline:3px solid #aa5b00;outline-offset:4px}button:disabled{opacity:.4;cursor:default}</style></head>
+<body><main><h1>Review Desk</h1><p>Open a saved review to see its current state.</p><canvas width="850" height="340" aria-label="Review preview"></canvas><nav aria-label="Review actions"><button id="open">Open review</button><button id="back" disabled>Back to saved work</button></nav></main>
+<script>
+const canvas=document.querySelector('canvas'),c=canvas.getContext('2d');
+function line(t,x,y,size=24,color='#243442'){c.fillStyle=color;c.font=`${size}px system-ui`;c.fillText(t,x,y);}
+function draw(open){c.clearRect(0,0,850,340);line(open?'Spring guide':'Saved work',32,55,30);if(open){c.fillStyle='#f3eafd';c.fillRect(28,87,794,66);line('Draft only. Nothing has been published.',44,129,25,'#5e3386');line('2 comments still need a response.',32,204);line('Review the comments before applying changes.',32,251,20);}else{line('Spring guide',32,128,26);line('Saved draft, 2 comments',32,177);line('Choose Open review to continue.',32,245,20);}document.querySelector('#back').disabled=!open;}
+document.querySelector('#open').onclick=()=>draw(true);document.querySelector('#back').onclick=()=>draw(false);draw(false);
+</script></body></html>

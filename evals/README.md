@@ -81,5 +81,9 @@ captured-response limits, informed mobile recovery and a partial fresh live-back
 attempt. They inform a narrow covered-control recovery cue, without turning
 automation interception into a product defect.
 
+The [live search retrial](search-retrial-2026-11-17.md) records a fresh successful
+query, link inspection and reset, with filter recovery evaluated separately.
+It distinguishes revised task clarity from evidence about the recovery cue.
+
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

@@ -34,6 +34,11 @@ For visual testing, diagnosis or fixes, read the
 [study brief](assets/study-brief.md) to set a proportionate scope, starting state,
 success criteria, permitted effects and stopping conditions.
 
+For sharing, review exchange or recovery across roles, use the protocol's
+[handoff checks](references/protocol.md#handoffs-and-recovery). A fresh agent
+context does not by itself isolate application data or establish a successful
+exchange.
+
 Use the environment's available controller and project-required browser workflow.
 No particular browser package, model or multi-agent framework is required. If
 access or fresh contexts are unavailable, report the resulting limitation rather

@@ -14,6 +14,7 @@ with actual values; omit fields that do not matter to the task.
 | Coverage | Selected journey, format variants and relevant recovery or resume path |
 | Environment | Revision, running build, browser/controller and workspace |
 | Input and fixture fidelity | Actual pointer, keyboard or gesture input; emulation versus hardware; example data and absent destination pages |
+| Handoff, if relevant | Actual outgoing artifact, recipient prerequisites, independent application state, stable shared fixture and returned-output check |
 | Evidence location | Authorized path and handling of sensitive data |
 | Permitted effects | Writes, destinations and actions already authorized |
 | Stop conditions | Task budget, repeated failure limit and unexpected effects |

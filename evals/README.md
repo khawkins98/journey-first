@@ -47,5 +47,9 @@ records desktop and emulated-mobile attempts, discovery friction, an incomplete
 keyboard goal and separate diagnosis. The synthetic Parcel Desk trial remains
 unexecuted.
 
+The [Pinment persistence and handoff trial](pinment-trial-2026-11-17.md) records
+draft recovery, isolated recipient reconstruction and actual returned-artifact
+checks, with explicit technical and task assistance. No product issue was justified.
+
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

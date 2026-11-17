@@ -33,6 +33,31 @@ The planner may inspect implementation and expected paths. Record predicted
 learnability problems separately from the neutral participant brief. Do not give
 the participant maintainer checklists or answers hidden in fixture instructions.
 
+## Handoffs and recovery
+
+When a task crosses roles, define what the sender produces, what the recipient
+legitimately knows, and what they must recover or return. Give the recipient the
+actual generated artifact, not a maintainer-recreated equivalent. Preserve the
+original alongside later revisions and compare contents against the task facts.
+
+Separate application-state isolation from agent-context isolation. Use a fresh
+browser/profile or verify that the receiving context has no sender draft or cached
+review data. Legitimate prerequisites, such as an already installed tool, may be
+prepared if they fit the task. Record them rather than making every handoff an
+installation test. The recipient must not inherit the state whose transfer is
+being evaluated.
+
+Treat sender draft recovery and recipient reconstruction as separate checks. Keep
+the target fixture and required local services stable through both roles and any
+returned artifact verification. Inspect the received and returned content, status
+and associations; generating a link or showing a success message is insufficient.
+Record environment dependencies, such as a localhost page that another machine
+cannot reach. Do not claim general portability from same-machine success.
+
+If an alternative artifact or route is needed, freeze the original attempt first.
+Supplying a different file/link or naming the recovery control is task assistance.
+Report which exchange path was actually tested and which remains unverified.
+
 ## Visual first attempt
 
 Start the participant at the agreed entry point. Supply legitimate task knowledge
@@ -44,6 +69,13 @@ interaction, but hidden DOM state and backend access must not provide task answe
 Record the controller and whether visual evidence was actually inspected. If a
 controller cannot operate a native dialog, treat that as an automation boundary
 until reproduced as a product issue.
+
+If browser chrome or a native chooser is unavailable, preserve that boundary.
+Within the existing authorization, a labelled technical launch of the product's
+normal entrypoint may support a later functional check. It does not establish
+unassisted installation or onboarding. Keep technical setup assistance distinct
+from hints about the task route, and do not count injected application state as
+evidence that the product successfully imported or recovered it.
 
 At meaningful decisions, capture a brief expectation, chosen action, visible
 result and evidence reference. Record missed controls, wrong turns, repeated

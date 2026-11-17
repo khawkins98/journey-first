@@ -25,5 +25,7 @@ scope. Preserve unresolved causes and rejected hypotheses.
 
 Record retest conditions, checks run, actual deliverables inspected, coverage gaps
 and residual uncertainty. Distinguish implementer checks from independent retests.
+For a handoff, record what the recipient could act on and what evidence or
+legitimate prerequisite they still needed.
 Do not report agent success as a human success rate. Suggest human validation when
 the decision depends on how intended users understand or learn the product.

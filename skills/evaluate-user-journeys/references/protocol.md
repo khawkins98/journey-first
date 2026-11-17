@@ -59,6 +59,14 @@ and associations; generating a link or showing a success message is insufficient
 Record environment dependencies, such as a localhost page that another machine
 cannot reach. Do not claim general portability from same-machine success.
 
+For advice or diagnostic handoffs, check whether the recipient can locate the
+affected source/passage, see the observed condition or comparison, distinguish
+correction from investigation, and identify the next action and return criteria.
+Trace a material finding from the app into the actual artifact. Concise outputs
+may omit technical detail, but should retain the evidence needed to act. Allow
+legitimate prerequisites such as the original document and authoritative business
+facts; do not invent them or classify their absence as export data loss.
+
 If an alternative artifact or route is needed, freeze the original attempt first.
 Supplying a different file/link or naming the recovery control is task assistance.
 Report which exchange path was actually tested and which remains unverified.

@@ -62,5 +62,9 @@ planning and actual PDF inspection. It preserves a nonvisual first attempt,
 assisted visual continuation and unresolved paper-selection behaviour, and informs
 an explicit screenshot preflight for visual work.
 
+The [PDF Signal Check trial](pdf-signal-trial-2026-11-17.md) checks diagnostic
+evidence and recipient actionability. It records three tracked product findings
+and a conditional semantic-completeness check for exported handoffs.
+
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.

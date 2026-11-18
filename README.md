@@ -93,14 +93,28 @@ host exposes that setting. In the first task, inspect which skill and supporting
 files actually load. If a model, account or tool limit prevents a task run, record
 execution as unverified even when discovery succeeded.
 
-Prefix one of these requests with `$evaluate-user-journeys` in Codex or
-`/evaluate-user-journeys` in Claude Code:
+Copy a prompt and delete the invocation for the other agent. In Claude Code,
+keep `/skill-name` at the very start of the message and add your task details
+after the prompt. In Codex, keep `$skill-name` and add details before or after
+the prompt.
 
-| Task | Request |
-| --- | --- |
-| Review a proposed flow | Review this checkout flow against the shopper's task. Map the decisions and recovery paths, and report likely obstacles. Do not edit the app or claim a visual trial. |
-| Test a visible journey | Test whether a user can find a publication, inspect it and restore broad browsing in this local app. Use the visible interface, preserve evidence and report verified findings. Do not edit the app. |
-| Repair and retest | Reproduce the reported problem in this local app, make the confirmed fix and retest the original task. Preserve the first attempt, inspect the actual output and report remaining uncertainty. Do not push or publish. |
+**Review a proposed flow**
+
+```text
+/evaluate-user-journeys $evaluate-user-journeys Walk through the proposed flow I described using the supplied material. Flag where a user might get stuck or need a way back. Review only.
+```
+
+**Test a live flow**
+
+```text
+/evaluate-user-journeys $evaluate-user-journeys Try the task I described in the visible app. Show evidence of what worked and where you got stuck. Leave the app unchanged.
+```
+
+**Fix and retest a flow**
+
+```text
+/evaluate-user-journeys $evaluate-user-journeys Reproduce the issue I described and save evidence of the first attempt. Fix it and verify the original task from start to finish. Keep the changes local.
+```
 
 Supply the app entry point and materials for your actual task. Check that the
 agent loads the skill before assessing the result. A visual test needs an
@@ -164,6 +178,13 @@ or success rates. The skill has been exercised on several applications, includin
 export defect followed by a [repair and fresh recipient retest](evals/pdf-handoff-retest-2026-11-17.md). This is evidence
 of practical use, not general effectiveness. The [evaluation index](evals/README.md)
 distinguishes completed checks from proposed dogfooding.
+
+## Companion project
+
+Reader First has skills for improving repository documentation and preparing
+commit messages and pull requests.
+
+https://github.com/khawkins98/reader-first
 
 ## Develop and dogfood
 

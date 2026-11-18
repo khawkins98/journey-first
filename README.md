@@ -93,23 +93,28 @@ host exposes that setting. In the first task, inspect which skill and supporting
 files actually load. If a model, account or tool limit prevents a task run, record
 execution as unverified even when discovery succeeded.
 
-Each prompt includes both invocations. Keep the leading `/skill-name` in Claude
-Code or keep `$skill-name` in Codex. Add your task details to the same message.
+Copy a prompt and delete the invocation for the other agent. In Claude Code,
+keep `/skill-name` at the very start of the message and add your task details
+after the prompt. In Codex, keep `$skill-name` and add details before or after
+the prompt.
 
 **Review a proposed flow**
 
-> `/evaluate-user-journeys` `$evaluate-user-journeys` Walk through the flow I described and flag
-> where a user might get stuck or need a way back.
+```text
+/evaluate-user-journeys $evaluate-user-journeys Walk through the proposed flow I described using the supplied material. Flag where a user might get stuck or need a way back. Review only.
+```
 
 **Test a live flow**
 
-> `/evaluate-user-journeys` `$evaluate-user-journeys` Try the task I described in the visible app.
-> Show what worked and where you got stuck. Leave the app unchanged.
+```text
+/evaluate-user-journeys $evaluate-user-journeys Try the task I described in the visible app. Show evidence of what worked and where you got stuck. Leave the app unchanged.
+```
 
 **Fix and retest a flow**
 
-> `/evaluate-user-journeys` `$evaluate-user-journeys` Reproduce the issue I described, fix it, and
-> verify the original task from start to finish.
+```text
+/evaluate-user-journeys $evaluate-user-journeys Reproduce the issue I described and save evidence of the first attempt. Fix it and verify the original task from start to finish. Keep the changes local.
+```
 
 Supply the app entry point and materials for your actual task. Check that the
 agent loads the skill before assessing the result. A visual test needs an

@@ -10,26 +10,108 @@ cognitive walkthroughs and visual agent sessions into a repeatable process.
 The foundations belong to their authors. This project contributes the evaluation
 protocol, agent briefings and evidence templates. See the [sources](SOURCES.md).
 
-## Use the skill
+## Install and use
 
-From a checkout, ask your agent:
+The installable package is `skills/evaluate-user-journeys`. It works as an
+instruction-based skill in Claude Code and Codex. Installation carries the
+protocol, templates and licence notices. The repository's evaluation records
+support development; you do not need to load them for an ordinary task.
 
-> Use the evaluate-user-journeys skill at
-> skills/evaluate-user-journeys/SKILL.md to review the checkout flow in my app.
-> Start with the user task, test the visible interface and report findings with
-> evidence. Do not implement changes yet.
+### Install the complete folder
 
-You can also install from a local checkout using the
-[Skills CLI](https://github.com/vercel-labs/skills):
+1. Reuse a local Journey First checkout, or clone the private repository with
+   authenticated Git access:
+
+   ```sh
+   git clone https://github.com/khawkins98/journey-first.git
+   ```
+
+2. Choose the agent and scope. Project scope makes the skill available in that
+   repository; personal scope makes it available across your projects. These are
+   the native locations in the [Codex documentation](https://learn.chatgpt.com/docs/build-skills)
+   and [Claude Code documentation](https://code.claude.com/docs/en/skills#choose-where-skills-load).
+
+   | Agent | Project directory | Personal directory |
+   | --- | --- | --- |
+   | Codex | `.agents/skills` | `~/.agents/skills` |
+   | Claude Code | `.claude/skills` | `~/.claude/skills` |
+
+3. From the repository you want to evaluate, copy the complete folder. Replace
+   both absolute paths. Change `skills_dir` for Claude Code or personal scope;
+   for example, use `"$HOME/.claude/skills"` for personal Claude Code skills.
+
+   ```sh
+   cd /absolute/path/to/target-repository
+   journey_first_checkout="/absolute/path/to/journey-first"
+   skills_dir=".agents/skills"
+   mkdir -p "$skills_dir"
+   test ! -e "$skills_dir/evaluate-user-journeys" &&
+     test ! -L "$skills_dir/evaluate-user-journeys" &&
+     cp -R "$journey_first_checkout/skills/evaluate-user-journeys" "$skills_dir/evaluate-user-journeys"
+   ```
+
+   The copy stops if that installation already exists. Inspect it before replacing
+   it. Keep the references, templates and licence texts together; copying only
+   `SKILL.md` loses required resources.
+
+### Verify and start a task
+
+Start a new session in the target repository. In Codex, type `$` and select
+`evaluate-user-journeys`. In Claude Code, type `/` and find
+`evaluate-user-journeys`. If it is missing, check that the chosen scope contains
+`evaluate-user-journeys/SKILL.md`, then restart. Check for duplicate project and
+personal installations if the wrong copy appears.
+
+Prefix one of these requests with `$evaluate-user-journeys` in Codex or
+`/evaluate-user-journeys` in Claude Code:
+
+| Task | Request |
+| --- | --- |
+| Review a proposed flow | Review this checkout flow against the shopper's task. Map the decisions and recovery paths, and report likely obstacles. Do not edit the app or claim a visual trial. |
+| Test a visible journey | Test whether a user can find a publication, inspect it and restore broad browsing in this local app. Use the visible interface, preserve evidence and report verified findings. Do not edit the app. |
+| Repair and retest | Reproduce the reported problem in this local app, make the confirmed fix and retest the original task. Preserve the first attempt, inspect the actual output and report remaining uncertainty. Do not push or publish. |
+
+Supply the app entry point and materials for your actual task. Check that the
+agent loads the skill before assessing the result. A visual test needs an
+available browser or application controller. An independent simulated participant
+needs a fresh agent context and authorization to delegate. When those are absent,
+the skill can still support a labelled flow review or informed check. It does not
+install tools, upload application data or promise a human usability study.
+
+To try from a checkout without installing, name the complete path in your prompt:
+“Use the skill at `/absolute/path/to/journey-first/skills/evaluate-user-journeys/SKILL.md`
+to review this flow.” This is explicit reference use, rather than installed
+discovery.
+
+### Update or remove
+
+For a manual installation, review and update your Journey First checkout, for
+example with `git pull --ff-only` from that checkout. Back up local edits in the
+installed copy, remove only its selected skill folder, then repeat the complete
+copy. Updating the checkout alone does not update a copied installation.
+
+To uninstall, remove only `evaluate-user-journeys` from the project or personal
+skills directory you chose, then start a new agent session. Leave other skills
+intact. If it still appears, check the other scope for another copy.
+
+### Optional: Skills CLI
+
+With Node.js 22.20 or later, the [Skills CLI](https://github.com/vercel-labs/skills)
+can install the package from your authenticated checkout. Run this from the target
+repository and select your agent; add `-g` for personal scope:
 
 ```sh
-npx skills add /absolute/path/to/journey-first --skill evaluate-user-journeys
+npx skills@1.9.0 add /absolute/path/to/journey-first --skill evaluate-user-journeys
 ```
 
-For agents without that CLI, copy the complete `skills/evaluate-user-journeys`
-folder into their supported skills directory. Keep its references, templates and
-licence files together. The skill requires an available browser or application
-controller for visual testing; it does not install one or upload application data.
+For a local-path CLI installation, review and update the checkout, back up any
+installed edits, then repeat the same `add` command to refresh the package. The
+CLI's update checker does not track updates for local sources. Use
+`npx skills@1.9.0 remove evaluate-user-journeys` to remove its CLI-managed
+installation. Match the original project or personal scope and review the selected
+installation before changing it. Manual copies are managed separately. See the
+[CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
+for scope options.
 
 ## What it does
 

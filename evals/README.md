@@ -93,6 +93,11 @@ It distinguishes revised task clarity from evidence about the recovery cue.
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.
 
+The [installed-skill checks](installation-2026-11-18.md) verify complete copies,
+native discovery, Codex invocation and selected removal. They distinguish Claude's
+successful discovery from its usage-limit-blocked task attempt, and record the
+local-source update limitation of the optional installer.
+
 ## Current decision
 
 The skill has found a confirmed useful defect and supported a repair and recipient

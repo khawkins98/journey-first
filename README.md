@@ -17,6 +17,11 @@ instruction-based skill in Claude Code and Codex. Installation carries the
 protocol, templates and licence notices. The repository's evaluation records
 support development; you do not need to load them for an ordinary task.
 
+Use a signed-in Claude Code or Codex that supports skills. The manual commands
+use Git and a macOS/Linux shell. On Windows, copy the same complete folders with
+your file manager or equivalent shell commands. Only the optional Skills CLI
+route needs Node.js.
+
 ### Install the complete folder
 
 1. Reuse a local Journey First checkout, or clone the private repository with
@@ -41,17 +46,18 @@ support development; you do not need to load them for an ordinary task.
    for example, use `"$HOME/.claude/skills"` for personal Claude Code skills.
 
    ```sh
-   cd /absolute/path/to/target-repository
    journey_first_checkout="/absolute/path/to/journey-first"
    skills_dir=".agents/skills"
-   mkdir -p "$skills_dir"
-   test ! -e "$skills_dir/evaluate-user-journeys" &&
+   cd "/absolute/path/to/target-repository" &&
+     mkdir -p "$skills_dir" &&
+     test ! -e "$skills_dir/evaluate-user-journeys" &&
      test ! -L "$skills_dir/evaluate-user-journeys" &&
      cp -R "$journey_first_checkout/skills/evaluate-user-journeys" "$skills_dir/evaluate-user-journeys"
    ```
 
-   The copy stops if that installation already exists. Inspect it before replacing
-   it. Keep the references, templates and licence texts together; copying only
+   The copy stops if the target directory is missing or that installation already
+   exists. Inspect it before replacing it. Keep the references, templates and
+   licence texts together; copying only
    `SKILL.md` loses required resources.
 
 ### Verify and start a task

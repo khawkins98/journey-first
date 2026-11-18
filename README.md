@@ -60,6 +60,25 @@ route needs Node.js.
    licence texts together; copying only
    `SKILL.md` loses required resources.
 
+### Pin and record the installed version
+
+For a reproducible installation, select a reviewed commit in a separate, clean
+tool checkout before copying. Replace the path and revision below; the revision
+is the full commit hash you have reviewed.
+
+```sh
+reviewed_revision="replace-with-reviewed-full-commit"
+git -C "/absolute/path/to/journey-first" checkout --detach "$reviewed_revision" &&
+  git -C "/absolute/path/to/journey-first" rev-parse HEAD
+```
+
+Keep a local installation receipt with the repository URL, printed commit hash,
+skill name, destination, scope, agent version and verification date. Note any local
+package edits or extra files; a commit alone identifies only the tracked source.
+Record discovery and task execution as separate results. The
+[dated installation record](evals/installation-2026-11-18.md#personal-installation-receipt)
+shows what was verified for our personal copies.
+
 ### Verify and start a task
 
 Start a new session in the target repository. In Codex, type `$` and select
@@ -67,6 +86,12 @@ Start a new session in the target repository. In Codex, type `$` and select
 `evaluate-user-journeys`. If it is missing, check that the chosen scope contains
 `evaluate-user-journeys/SKILL.md`, then restart. Check for duplicate project and
 personal installations if the wrong copy appears.
+
+Check the loaded `SKILL.md` path against the destination and scope you selected,
+using the host's skill details where available. Check its enabled state if the
+host exposes that setting. In the first task, inspect which skill and supporting
+files actually load. If a model, account or tool limit prevents a task run, record
+execution as unverified even when discovery succeeded.
 
 Prefix one of these requests with `$evaluate-user-journeys` in Codex or
 `/evaluate-user-journeys` in Claude Code:
@@ -91,10 +116,12 @@ discovery.
 
 ### Update or remove
 
-For a manual installation, review and update your Journey First checkout, for
-example with `git pull --ff-only` from that checkout. Back up local edits in the
-installed copy, remove only its selected skill folder, then repeat the complete
-copy. Updating the checkout alone does not update a copied installation.
+For a pinned detached checkout, select the next reviewed commit explicitly. For a
+branch checkout, review upstream changes and update it, for example with
+`git pull --ff-only` from that checkout. Back up local edits in the installed
+copy, remove only the selected skill folder, then repeat the complete copy.
+Updating the checkout alone does not update a copied installation. Update the
+receipt after copying and rechecking discovery and task execution.
 
 To uninstall, remove only `evaluate-user-journeys` from the project or personal
 skills directory you chose, then start a new agent session. Leave other skills

@@ -108,7 +108,9 @@ local-source update limitation of the optional installer.
 ## Current decision
 
 The skill has found a confirmed useful defect and supported a repair and recipient
-retest. Finish the initial guidance without more protocol expansion. The next
+retest. Static artifact mode now records adjustments from one real generated deck
+and one synthetic trial. Change it again only when another real document review
+shows a gap. Avoid further protocol expansion without such evidence. The next
 useful calibration is an intended editor using the revised handoff, rather than
 another unrelated repository trial. Human validation and controlled comparisons
 remain proposed, not completed or implied by agent success.

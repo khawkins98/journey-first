@@ -19,13 +19,11 @@ inspected output are separate states. Identify what must survive, such as prior
 decisions or unrelated records. Avoid filling unknown rights, approvals or business
 facts with plausible inventions.
 
-Before handoff, verify that the intended instance is still running and its
-starting surface is reachable. For a visual trial, capture and inspect a starting
-screenshot before dispatch; a readable accessibility tree alone does not establish
-visual access. For rendered pages, also check that the smallest text is legible
-and list the channels the render drops. If capture fails, use a documented
-available fallback or label the attempt nonvisual and report its narrower
-coverage.
+Before handoff, verify that the intended instance is still running and its starting
+surface is reachable. For a visual trial, capture and inspect a starting screenshot
+before dispatch; a readable accessibility tree alone does not establish visual
+access. If capture fails, use a documented available fallback or label the attempt
+nonvisual and report its narrower coverage.
 
 Check whether the fixture and permitted actions can support
 the selected goal. If a prerequisite is excluded, prepare an authorized simulated
@@ -123,9 +121,8 @@ a decision or finding, not satisfy a fixed quota. Preserve the unassisted record
 before fixes or resets; mark subsequent assistance and changed starting conditions.
 
 Set a practical stopping budget in advance. For example, stop after two repetitions
-of the same failure without new information, or after the agreed task time. For a
-reading task, use one ordered pass with recorded lookbacks. This is an operational
-default, not a scientific usability threshold. Record the unmet
+of the same failure without new information, or after the agreed task time. This
+is an operational default, not a scientific usability threshold. Record the unmet
 goal and allow a separately labelled assisted attempt when useful and authorized.
 
 Stop before unexpected destructive effects, writes outside scope or actions whose
@@ -151,9 +148,7 @@ evidence. An incomplete sampled route is not proof that all routes are blocked.
 Inspect the relevant pipeline before attributing responsibility: input, extracted
 or converted data, stored state, app representation and final output. For example,
 a missing caption might be absent in the source, dropped by conversion or hidden
-by the renderer. When a tool or agent generated the artifact from a source,
-compare each figure, claim and citation with that source. Keep the cause
-unresolved until evidence identifies it.
+by the renderer. Keep the cause unresolved until evidence identifies it.
 
 Prioritize inability to reach a goal, loss of work, wrong output and misleading
 feedback before cosmetic friction. Review repeated problems across the affected

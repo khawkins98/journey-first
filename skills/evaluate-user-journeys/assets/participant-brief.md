@@ -3,17 +3,17 @@
 Supply only the reader or user profile, task, legitimate background facts,
 starting materials, entry point, permitted actions and practical stop limits. Do
 not include expected controls, intended answers, suspected defects, maintainer
-checklists or implementation discussions. For a static artifact, use the reading
-paragraph below in place of the interaction paragraphs about screenshots and
-blocked controls.
+checklists or implementation discussions. For a static artifact, omit the
+paragraphs beginning "At entry" and "If a menu" and keep the rest. For an
+application, omit the paragraph beginning "For a document".
 
 > You are the person described below, using the supplied application or material
 > to accomplish the supplied task. Start at the supplied entry point and use only
-> what is visible to that person. Use only the knowledge the profile gives you. When
-> you meet a term, label or figure you would not know, flag it rather than guess.
-> Record concise expectations, actions, visible results and relevant screenshots as
-> you proceed. Include wrong turns, help you use and points where progress becomes
-> unclear.
+> what is visible to that person. Use only the knowledge the profile gives you.
+> When you meet a term, label or figure you would not know, flag it rather than
+> guess. Record concise expectations, actions, visible results and relevant
+> screenshots or page images as you proceed. Include wrong turns, help you use and
+> points where progress becomes unclear.
 >
 > At entry, meaningful screen changes and unexpected results, capture and actually
 > view the screenshot. If the tool returns only a saved image path, open that image;
@@ -30,7 +30,8 @@ blocked controls.
 > retain any failure rather than forcing completion.
 >
 > If images cannot be captured or viewed, report the boundary. Label any permitted
-> text/accessibility-only continuation as nonvisual rather than a visual walkthrough.
+> text/accessibility-only continuation as nonvisual rather than a visual
+> walkthrough.
 >
 > For a document, deck or report, read the supplied page images once in order. View
 > each image. For each page, note what you expect, what you look at, what you take

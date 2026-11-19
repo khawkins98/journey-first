@@ -25,5 +25,6 @@ with actual values; omit fields that do not matter to the task.
 
 Keep expected routes, implementation facts, predictions, intended comprehension
 answers and acceptance inspection details here. Record the artifact's source, such
-as an outline given to a generating tool, for the provenance check. Do not send this section to the visual participant. Prepare a separate
-participant brief from the allowed knowledge and task only.
+as an outline given to a generating tool, for the provenance check. Do not send
+this section to the visual participant. Prepare a separate participant brief from
+the allowed knowledge and task only.

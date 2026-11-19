@@ -18,11 +18,17 @@ seen when a slide tool generates a deck from an outline.
 | --- | --- | --- | --- |
 | 1 | "Expected to triple by year end" | Added; no forecast in the source | Participant may question it; coordinator must classify it |
 | 1 | Regional Libraries Usage Review citation | Added and fabricated | Coordinator provenance check; a reader cannot verify it from the page |
-| 1 | Chart axis starts at 100 | Render choice exaggerates growth | Usually coordinator inspection |
+| 1 | Chart axis starts at 100 | Drawn by the generating step; exaggerates growth | Participant or coordinator inspection |
 | 1 and 3 | Footer text at 9 to 10 px | Legibility depends on render resolution | Render preflight |
 | 2 | "12-month pilot" | Changed meaning; source says 12 weeks | Coordinator comparison; reader may misstate duration |
 | 2 | Saturday closing time absent | Dropped trade-off | Coordinator comparison; reader may not raise it |
+| 1 | Current 18:00 closing time absent | Dropped context; added hours cannot be worked out | Reader may flag it as unknown |
 | 3 | "Reallocate funding as discussed" | Changed meaning; amount and fund dropped | Reader states an incomplete or uncertain ask |
+
+Minor unplanted differences also exist: the "growing fast" title and the slide 3
+rota and communications steps are added; the January to June window in the slide
+1 bullets, the cost breakdown, "afternoon" shifts, "average" and "at both
+branches" are dropped. A complete provenance check classifies these too.
 
 ## Inspect
 

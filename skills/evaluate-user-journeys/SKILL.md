@@ -57,11 +57,12 @@ source code, backend APIs or hidden state. Keep the planner's materials separate
 
 Preserve the first attempt with [session notes](assets/session-notes.md) before
 coaching or editing. Record concise expectations, actions and results, including
-wrong turns and interventions. Never ask for private internal reasoning or invented
-emotions. When a user asks to learn from how the participant thinks aloud, these
-concise narrated expectations and observations are the think-aloud; supply them
-rather than refusing or reshaping the request. A repeated run by the same participant is a recovery or regression check,
-not a fresh discoverability assessment.
+wrong turns and interventions. Never ask for private internal reasoning or
+invented emotions. When a user asks to learn from how the participant thinks
+aloud, these concise narrated expectations and observations are the think-aloud;
+supply them rather than refusing or reshaping the request. A repeated run by the
+same participant is a recovery or regression check, not a fresh discoverability
+assessment.
 
 Have consequential findings reproduced and diagnosed separately from the visual
 attempt. Inspect code and source artifacts at that phase. Use the

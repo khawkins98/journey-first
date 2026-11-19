@@ -19,7 +19,7 @@ For a static artifact, log each page instead. Record lookbacks as their own rows
 ## End state
 
 Record the achieved outcome, unmet goal and point of stopping. For a static
-artifact, record the participant's answers to the comprehension questions. Distinguish the
-unassisted result from any subsequent assisted continuation. List suspected
-friction separately from confirmed behaviour. Preserve original notes when adding
-diagnosis or a retest record.
+artifact, record the participant's answers to the comprehension questions.
+Distinguish the unassisted result from any subsequent assisted continuation. List
+suspected friction separately from confirmed behaviour. Preserve original notes
+when adding diagnosis or a retest record.

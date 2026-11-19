@@ -20,9 +20,9 @@ For a static artifact review, compare comprehension instead.
 | Question | Intended answer | Participant's answer | Match | Evidence |
 | --- | --- | --- | --- | --- |
 
-A ranked friction list may replace separate findings. Give each item its page,
-observed problem, provenance, attributed cause and proposed fix. Add a short
-section on what worked.
+A ranked friction list may replace separate findings, with rank numbers as the
+identifiers. Give each item its page, observed problem, provenance, attributed
+cause and proposed fix. Add a short section on what worked.
 
 ## Findings and changes
 
@@ -34,8 +34,8 @@ scope. Preserve unresolved causes and rejected hypotheses.
 
 Record retest conditions, checks run, actual deliverables inspected, coverage gaps
 and residual uncertainty. Name each channel the participant could not perceive and
-what that means for the scope of the claims. Distinguish implementer checks from independent retests.
-For a handoff, record what the recipient could act on and what evidence or
-legitimate prerequisite they still needed.
-Do not report agent success as a human success rate. Suggest human validation when
-the decision depends on how intended users understand or learn the product.
+what that means for the scope of the claims. Distinguish implementer checks from
+independent retests. For a handoff, record what the recipient could act on and
+what evidence or legitimate prerequisite they still needed. Do not report agent
+success as a human success rate. Suggest human validation when the decision
+depends on how intended users understand or learn the product.

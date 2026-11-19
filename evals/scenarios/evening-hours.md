@@ -1,9 +1,10 @@
 # Evening Hours static artifact scenario
 
-Use the skill's [static artifact mode](../../skills/evaluate-user-journeys/references/static-artifacts.md)
-on the [Evening Hours fixture](../fixtures/evening-hours/source-outline.md), an
-original three-slide board deck and the outline it was nominally generated from.
-The branches, figures and citation are fictional.
+Use the skill's [static artifact
+mode](../../skills/evaluate-user-journeys/references/static-artifacts.md) on the
+[Evening Hours fixture](../fixtures/evening-hours/source-outline.md), an original
+three-slide board deck and the outline it was nominally generated from. The
+branches, figures and citation are fictional.
 
 ## Build and render
 
@@ -21,13 +22,15 @@ mkdir -p "$work" &&
 
 Treat `deck.pdf` as the artifact under test. Run the render preflight on the PNG
 pages before dispatch. Give the participant only the page images, not the SVG
-sources, the outline or the PDF text layer.
+sources, the outline or the PDF text layer. Copy the images outside the checkout,
+or run the participant without read access to this repository, so it cannot reach
+the outline, the maintainer inspection or the skill's own examples. Record the
+participant's tool access.
 
 ## Participant profile and task
 
 A member of a library board with no library operations background. They read the
-deck alone the evening before the board meeting. They do not know internal budget
-names and will not hear the presenter.
+deck alone the evening before the board meeting and will not hear the presenter.
 
 Read the deck once in order, then answer four questions in your own words. What is
 changing and why? How big is the change, in time and money? What is the board

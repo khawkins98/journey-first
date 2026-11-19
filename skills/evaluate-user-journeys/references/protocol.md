@@ -19,12 +19,13 @@ inspected output are separate states. Identify what must survive, such as prior
 decisions or unrelated records. Avoid filling unknown rights, approvals or business
 facts with plausible inventions.
 
-Before handoff, verify that the intended instance is still running and its starting
-surface is reachable. For a visual trial, capture and inspect a starting screenshot
-before dispatch; a readable accessibility tree alone does not establish visual
-access. For rendered pages, also check that the smallest text is legible and list
-the channels the render drops. If capture fails, use a documented available fallback or label the attempt
-nonvisual and report its narrower coverage.
+Before handoff, verify that the intended instance is still running and its
+starting surface is reachable. For a visual trial, capture and inspect a starting
+screenshot before dispatch; a readable accessibility tree alone does not establish
+visual access. For rendered pages, also check that the smallest text is legible
+and list the channels the render drops. If capture fails, use a documented
+available fallback or label the attempt nonvisual and report its narrower
+coverage.
 
 Check whether the fixture and permitted actions can support
 the selected goal. If a prerequisite is excluded, prepare an authorized simulated

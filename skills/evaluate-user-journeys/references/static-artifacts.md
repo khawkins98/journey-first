@@ -59,12 +59,12 @@ Allow a second, labelled pass only when a specific question needs it.
 ## Verify and attribute
 
 Inspect the material pages yourself before accepting findings. The coordinator
-often finds defects the participant missed, such as a misleading axis, inconsistent
+may find defects the participant missed, such as a misleading axis, inconsistent
 emphasis or text too small to read. Record these as coordinator observations, not
 participant evidence.
 
 When another tool or agent produced the artifact from a source, compare each
-figure, claim and citation with that source. Classify each difference.
+figure, claim and citation with that source. Classify each item.
 
 | Classification | Meaning |
 | --- | --- |
@@ -80,9 +80,10 @@ right place. Keep the cause unresolved when the pipeline cannot be inspected.
 
 ## Report
 
-A ranked friction list is an acceptable report shape for artifact reviews. Each
-item names the page, the observed problem, its provenance, its attributed cause
-and the proposed fix. Add the comprehension comparison table, a short section on
-what worked and the untested channels. For each untested channel, state how it
-limits the claims; for example, a deck read without its presenter's narration
-does not show how the spoken presentation lands.
+A ranked friction list is an acceptable report shape for artifact reviews. Rank
+numbers serve as the stable finding identifiers. Each item names the page, the
+observed problem, its provenance, its attributed cause and the proposed fix. Add
+the comprehension comparison table, a short section on what worked and the
+untested channels. For each untested channel, state how it limits the claims; for
+example, a deck read without its presenter's narration does not show how the
+spoken presentation lands.

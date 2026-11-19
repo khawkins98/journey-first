@@ -18,6 +18,7 @@ def check():
     required = [
         'SKILL.md', 'agents/openai.yaml', 'LICENSE', 'LICENSE-MIT', 'LICENSING.md',
         'references/protocol.md', 'references/methods-and-tools.md',
+        'references/static-artifacts.md',
         'assets/study-brief.md', 'assets/participant-brief.md',
         'assets/session-notes.md', 'assets/findings.md', 'assets/report.md',
     ]

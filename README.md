@@ -168,6 +168,9 @@ for scope options.
 4. Preserve observations, reproduce material findings and check their causes.
 5. When fixes are requested, retest the journey and inspect the actual outcome.
 
+Decks, documents and exported PDFs use the same steps. Pages act as screens and
+the outcome is comprehension or a decision the reader can act on.
+
 Choose the parts the task needs. A quick flow review need not launch a browser;
 a small interaction fix need not trigger a whole-product study. Use the project's
 existing controller and respect its instructions and the user's authorization.

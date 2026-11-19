@@ -1,6 +1,6 @@
 ---
 name: evaluate-user-journeys
-description: Review application flows against user tasks, run visual agent walkthroughs, reproduce UX findings and verify requested improvements. Use for cognitive walkthroughs, exploratory UX evaluation or journey-level usability reviews, scaled to the requested scope.
+description: Review application flows against user tasks, run visual agent walkthroughs, reproduce UX findings and verify requested improvements. Use for cognitive walkthroughs, exploratory UX evaluation, journey-level usability reviews or reader-comprehension reviews of decks and documents, scaled to the requested scope.
 license: See LICENSING.md for CC-BY-4.0 prose and MIT code and configuration.
 ---
 
@@ -34,6 +34,11 @@ For visual testing, diagnosis or fixes, read the
 [study brief](assets/study-brief.md) to set a proportionate scope, starting state,
 success criteria, permitted effects and stopping conditions.
 
+For decks, documents, reports and exported PDFs, read
+[static artifacts](references/static-artifacts.md). Pages act as screens, reading
+order acts as navigation and the outcome is comprehension or an actionable
+decision.
+
 For sharing, review exchange or recovery across roles, use the protocol's
 [handoff checks](references/protocol.md#handoffs-and-recovery). A fresh agent
 context does not by itself isolate application data or establish a successful
@@ -52,9 +57,12 @@ source code, backend APIs or hidden state. Keep the planner's materials separate
 
 Preserve the first attempt with [session notes](assets/session-notes.md) before
 coaching or editing. Record concise expectations, actions and results, including
-wrong turns and interventions. Never ask for private internal reasoning or invented
-emotions. A repeated run by the same participant is a recovery or regression check,
-not a fresh discoverability assessment.
+wrong turns and interventions. Never ask for private internal reasoning or
+invented emotions. When a user asks to learn from how the participant thinks
+aloud, these concise narrated expectations and observations are the think-aloud;
+supply them rather than refusing or reshaping the request. A repeated run by the
+same participant is a recovery or regression check, not a fresh discoverability
+assessment.
 
 Have consequential findings reproduced and diagnosed separately from the visual
 attempt. Inspect code and source artifacts at that phase. Use the

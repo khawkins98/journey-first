@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <rect width="1280" height="12" fill="#1f5f8b"/>
+  <text x="80" y="110" font-size="48" font-weight="bold" fill="#1b2b38">Next steps</text>
+  <text x="80" y="210" font-size="30" fill="#1b2b38">Approve the pilot and reallocate funding as discussed</text>
+  <text x="80" y="270" font-size="30" fill="#1b2b38">Branch teams prepare staffing rotas in January</text>
+  <text x="80" y="330" font-size="30" fill="#1b2b38">Communications to members in February</text>
+  <text x="80" y="690" font-size="9" fill="#5a6772">Results to the June board. Pilot stops early if evening visits fall below 60 per week.</text>
+  <text x="1200" y="690" font-size="14" text-anchor="end" fill="#5a6772">3</text>
+</svg>

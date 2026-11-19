@@ -90,6 +90,13 @@ The [live search retrial](search-retrial-2026-11-17.md) records a fresh successf
 query, link inspection and reset, with filter recovery evaluated separately.
 It distinguishes revised task clarity from evidence about the recovery cue.
 
+The [Evening Hours static artifact trial](evening-hours-trial-2026-11-19.md) applies
+the static artifact mode to a synthetic generated deck. A fresh participant read
+page images against withheld comprehension questions; the coordinator's source
+comparison found the changed duration and fabricated citation the reader accepted.
+Its [scenario](scenarios/evening-hours.md) separates the
+[maintainer inspection](maintainer/evening-hours.md).
+
 Add dated execution records after runs, preserving their conditions and limitations. Do not replace
 the original failed attempt with the transcript of a successful retest.
 

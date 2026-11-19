@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <rect width="1280" height="12" fill="#1f5f8b"/>
+  <text x="80" y="110" font-size="48" font-weight="bold" fill="#1b2b38">Evening demand is growing fast</text>
+  <text x="80" y="180" font-size="26" fill="#1b2b38">Weekday visits after 17:00 rose from 120 to 210 per week</text>
+  <text x="80" y="220" font-size="26" fill="#1b2b38">38 requests for later opening logged at the desk</text>
+  <text x="80" y="260" font-size="26" font-weight="bold" fill="#1b2b38">Evening use is expected to triple by year end</text>
+  <g transform="translate(700,300)">
+    <text x="0" y="0" font-size="18" fill="#1b2b38">Average weekday evening visits per week, 2026</text>
+    <line x1="40" y1="300" x2="500" y2="300" stroke="#1b2b38" stroke-width="2"/>
+    <line x1="40" y1="20" x2="40" y2="300" stroke="#1b2b38" stroke-width="2"/>
+    <text x="30" y="305" font-size="14" text-anchor="end" fill="#1b2b38">100</text>
+    <text x="30" y="165" font-size="14" text-anchor="end" fill="#1b2b38">160</text>
+    <text x="30" y="30" font-size="14" text-anchor="end" fill="#1b2b38">220</text>
+    <rect x="60"  y="257" width="52" height="43"  fill="#1f5f8b"/>
+    <rect x="135" y="211" width="52" height="89"  fill="#1f5f8b"/>
+    <rect x="210" y="189" width="52" height="111" fill="#1f5f8b"/>
+    <rect x="285" y="143" width="52" height="157" fill="#1f5f8b"/>
+    <rect x="360" y="97"  width="52" height="203" fill="#1f5f8b"/>
+    <rect x="435" y="51"  width="52" height="249" fill="#1f5f8b"/>
+    <g font-size="14" text-anchor="middle" fill="#1b2b38">
+      <text x="86" y="320">Jan</text><text x="161" y="320">Feb</text><text x="236" y="320">Mar</text>
+      <text x="311" y="320">Apr</text><text x="386" y="320">May</text><text x="461" y="320">Jun</text>
+    </g>
+  </g>
+  <text x="80" y="690" font-size="10" fill="#5a6772">Source: branch door counts; Regional Libraries Usage Review 2025, p. 14</text>
+  <text x="1200" y="690" font-size="14" text-anchor="end" fill="#5a6772">1</text>
+</svg>

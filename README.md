@@ -86,9 +86,10 @@ git -C "/absolute/path/to/journey-first" checkout --detach "$reviewed_revision" 
 Keep a local installation receipt with the repository URL, printed commit hash,
 skill name, destination, scope, agent version and verification date. Note any local
 package edits or extra files; a commit alone identifies only the tracked source.
-Record discovery and task execution as separate results. The
-[dated installation record](evals/installation-2026-11-18.md#personal-installation-receipt)
-shows what was verified for our personal copies.
+Record discovery and task execution as separate results. Keep the receipt with
+your own notes; it describes your machine rather than the package. The
+[installation checks](evals/installation-2026-11-18.md) record what was verified
+for the documented commands.
 
 ### Verify and start a task
 

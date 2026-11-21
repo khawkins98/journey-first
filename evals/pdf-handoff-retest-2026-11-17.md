@@ -87,7 +87,7 @@ Issues 17 and 18 remain separate; their presence prevents a claim that the entir
 report is now free of problems.
 
 Raw artifacts, renders, exact briefs and original responses stay private in
-ignored `.eval-work/pdf-handoff-retest-2026-11-17/`. The fresh recipient inspected
+ignored local storage. The fresh recipient inspected
 the same bytes as the coordinator. No transcript, PDF or application source is
 redistributed in this skill repository. The preexisting untracked guide in the
 application repository was left unread and untouched.

@@ -98,13 +98,12 @@ the evidence and task design, rather than a search-specific universal rule.
 
 ## Preservation and limits
 
-Raw setup, exact briefings, original notes and captures remain in ignored
-`.eval-work/syndicated-search-2026-11-17/`. Separate records are `report.md`,
-`live-followup/notes.md` and `fresh-live/report.md`. The parent inspected selected
+Raw setup, exact briefings, original notes and captures remain in ignored local
+storage. The parent inspected selected
 desktop/mobile captures and the final intercepted-control image. No captured
 public content, artwork, source code or transcript copies are redistributed here.
 
-Only owned tabs/services were closed and source remained clean. There were no
+Source remained clean. There were no
 credentials, external writes, exports or destination visits. No unit/full-build
 suite ran for an unchanged product. Structural/link and platform checks cover the
 guidance change. API availability and live records remain external dependencies.

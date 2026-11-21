@@ -71,9 +71,8 @@ cue. The original partial trial remains unchanged. A fresh agent context is not 
 human participant; this supplies no human success rate or proof of broad usability.
 
 Exact briefs, frozen participant notes, coordinator reports and captures remain
-private in ignored `.eval-work/search-retrial-2026-11-17/`. Only this sanitized
-summary is tracked. Owned tabs and services were closed, and the target source remained clean.
-No product source, dependencies or fixtures changed. No
+private in ignored local storage. Only this sanitized summary is tracked. No
+product source, dependencies or fixtures changed. No
 product defect or new tracker issue was established. The skill already covered the
 observed recovery, so no additional protocol rule was added.
 

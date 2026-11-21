@@ -22,6 +22,8 @@ application, omit the paragraph beginning "For a document".
 > the action. Link those observations to the viewed image. Accessibility references
 > can help you operate controls, but must not replace the screen as evidence for
 > visual claims. Avoid a screenshot quota or commentary on every unchanged click.
+> If something looks broken, missing or cut off, describe what you see and label it
+> as possibly a capture limitation. Do not guess its cause.
 >
 > If a menu, dialog or overlay blocks an action, inspect the current image and
 > foreground layer before trying another background control. An accessibility

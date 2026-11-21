@@ -28,7 +28,9 @@ cause and proposed fix. Add a short section on what worked.
 
 Link stable finding identifiers. Prioritize task impact and separate observations,
 causal diagnosis and proposals. State what changed only if implementation was in
-scope. Preserve unresolved causes and rejected hypotheses.
+scope. Preserve unresolved causes and rejected hypotheses. List controller
+artifacts that were ruled out, with how they were ruled out, rather than dropping
+them or reporting them as defects.
 
 ## Verification and next steps
 

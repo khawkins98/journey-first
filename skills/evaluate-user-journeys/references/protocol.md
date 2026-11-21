@@ -25,6 +25,14 @@ before dispatch; a readable accessibility tree alone does not establish visual
 access. If capture fails, use a documented available fallback or label the attempt
 nonvisual and report its narrower coverage.
 
+Check capture fidelity before dispatch, because a capture can misrepresent a page
+that renders correctly in a browser. Confirm that the controller shows lazy-loaded
+images after they load, shows content revealed on scroll, and renders a narrow
+target viewport at its true width. Measure the rendered width, for example the
+document's `scrollWidth` against `clientWidth`, rather than trusting a window-size
+flag; headless browsers can enforce a minimum window width. Record any limit as an
+automation boundary in the study brief.
+
 Check whether the fixture and permitted actions can support
 the selected goal. If a prerequisite is excluded, prepare an authorized simulated
 state or narrow the task and record the coverage gap. Do not send a participant
@@ -135,7 +143,10 @@ must not send stakeholder messages or publish outputs without authorization.
 Freeze the session evidence. A reviewer with access to code and diagnostic
 artifacts can now reproduce material findings. Separate product behaviour, setup
 failure, automation limitation and untested hypothesis. Do not call an automation
-failure a product defect without checking.
+failure a product defect without checking. Reproduce a visual finding in a real
+browser measurement before accepting it; unloaded lazy images, unrevealed scroll
+content and a wider-than-requested viewport are capture artifacts until shown
+otherwise. Keep a ruled-out finding in the report as a controller artifact.
 Check that a failed action used the controller's supported mechanism before
 assigning a cause. Record procedural mistakes; a later corrected attempt is
 follow-up evidence, not a replacement for the original action.

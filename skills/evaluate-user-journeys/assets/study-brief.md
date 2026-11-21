@@ -10,6 +10,7 @@ with actual values; omit fields that do not matter to the task.
 | Goal | Outcome, rather than a sequence of controls; for a static artifact, the comprehension questions or decision |
 | Starting state | Entry point, fixture, prior work and prerequisites |
 | Handoff preflight | Target is live; starting screenshot inspected for visual work; fixture and permitted actions support the goal, or coverage is narrowed |
+| Capture fidelity, for visual work | Lazy images load, scroll-revealed content appears and the narrow viewport's measured width matches the target; limits recorded as automation boundaries |
 | Render preflight, for static artifacts | Render tool and resolution; first page and smallest text checked for legibility; channels the render drops |
 | Success and preservation | Observable result and what must remain intact |
 | Coverage | Selected journey, format variants and relevant recovery or resume path |

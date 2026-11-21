@@ -20,11 +20,11 @@ protocol, agent briefings and evidence templates. See the [sources](SOURCES.md).
 ## Install and use
 
 The installable package is `skills/evaluate-user-journeys`. It works as an
-instruction-based skill in Claude Code and Codex. Installation carries the
-protocol, templates and licence notices. The repository's evaluation records
+instruction-based skill in Claude Code, Codex and Antigravity. Installation
+carries the protocol, templates and licence notices. The repository's evaluation records
 support development; you do not need to load them for an ordinary task.
 
-Use a signed-in Claude Code or Codex that supports skills. The manual commands
+Use a signed-in Claude Code, Codex or Antigravity that supports skills. The manual commands
 use Git and a macOS/Linux shell. On Windows, copy the same complete folders with
 your file manager or equivalent shell commands. Only the optional Skills CLI
 route needs Node.js.
@@ -47,6 +47,10 @@ route needs Node.js.
    | --- | --- | --- |
    | Codex | `.agents/skills` | `~/.agents/skills` |
    | Claude Code | `.claude/skills` | `~/.claude/skills` |
+   | Antigravity (`agy`) | `.agents/skills` | `~/.gemini/config/skills` |
+
+   Antigravity documents these locations in its built-in `agy-customizations`
+   skill rather than a public page.
 
 3. From the repository you want to evaluate, copy the complete folder. Replace
    both absolute paths. Change `skills_dir` for Claude Code or personal scope;
@@ -88,10 +92,18 @@ shows what was verified for our personal copies.
 
 ### Verify and start a task
 
-Start a new session in the target repository. In Codex, type `$` and select
-`evaluate-user-journeys`. In Claude Code, type `/` and find
-`evaluate-user-journeys`. If it is missing, check that the chosen scope contains
-`evaluate-user-journeys/SKILL.md`, then restart. Check for duplicate project and
+Start a new session in the target repository and invoke the skill at the start
+of your message.
+
+| Agent | Invocation |
+| --- | --- |
+| Claude Code | `/evaluate-user-journeys` |
+| Antigravity (`agy`) | `/evaluate-user-journeys` |
+| Codex | `$evaluate-user-journeys` |
+
+Typing `$` in Codex or `/` in Claude Code lists available skills. If the skill
+is missing, check that the chosen scope contains `evaluate-user-journeys/SKILL.md`,
+then restart. Check for duplicate project and
 personal installations if the wrong copy appears.
 
 Check the loaded `SKILL.md` path against the destination and scope you selected,
@@ -100,10 +112,11 @@ host exposes that setting. In the first task, inspect which skill and supporting
 files actually load. If a model, account or tool limit prevents a task run, record
 execution as unverified even when discovery succeeded.
 
-Copy a prompt and delete the invocation for the other agent. In Claude Code,
-keep `/skill-name` at the very start of the message and add your task details
-after the prompt. In Codex, keep `$skill-name` and add details before or after
-the prompt.
+Copy a prompt and keep the invocation for your agent. In Claude Code and
+Antigravity, keep `/evaluate-user-journeys` at the very start of the message and
+add your task details after the prompt. In Codex, keep `$evaluate-user-journeys`
+and add details before or after the prompt. Useful details are the entry point or
+material, the intended user and what success looks like.
 
 **Review a proposed flow**
 
@@ -121,6 +134,12 @@ the prompt.
 
 ```text
 /evaluate-user-journeys $evaluate-user-journeys Reproduce the issue I described and save evidence of the first attempt. Fix it and verify the original task from start to finish. Keep the changes local.
+```
+
+**Read a document, deck or PDF as its audience would**
+
+```text
+/evaluate-user-journeys $evaluate-user-journeys Have a fresh participant read the supplied document as the reader I described, then say what it asks and what they would challenge. Compare that with the intended answers I give you separately, and check its figures and citations against the source.
 ```
 
 Supply the app entry point and materials for your actual task. Check that the
@@ -143,6 +162,22 @@ branch checkout, review upstream changes and update it, for example with
 copy, remove only the selected skill folder, then repeat the complete copy.
 Updating the checkout alone does not update a copied installation. Update the
 receipt after copying and rechecking discovery and task execution.
+
+For personal copies with no local edits, this loop refreshes all three agents
+from an updated checkout. It replaces each installed folder without inspecting
+it, so compare any copy you may have edited first, and remove directories for
+agents you do not use.
+
+```sh
+journey_first_checkout="/absolute/path/to/journey-first"
+for skills_dir in "$HOME/.claude/skills" "$HOME/.agents/skills" "$HOME/.gemini/config/skills"; do
+  rm -rf "$skills_dir/evaluate-user-journeys" &&
+    cp -R "$journey_first_checkout/skills/evaluate-user-journeys" "$skills_dir/evaluate-user-journeys"
+done &&
+  git -C "$journey_first_checkout" rev-parse HEAD
+```
+
+Start a new session in each agent afterwards so it loads the new copy.
 
 To uninstall, remove only `evaluate-user-journeys` from the project or personal
 skills directory you chose, then start a new agent session. Leave other skills

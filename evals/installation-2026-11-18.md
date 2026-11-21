@@ -97,3 +97,21 @@ were not rerun. Earlier project-scoped discovery succeeded, while the task attem
 encountered the account's weekly usage limit. Execution remains unverified.
 This documentation follow-up changed no installed packages, skill bodies or
 credentials and made no new model calls.
+
+## Update and Antigravity receipt
+
+On 21 November 2026, the user authorized updating the personal copies and adding
+Antigravity. Source commit: `4286831b084bee3b927893670f47a3054e92601d`.
+
+| Agent | Personal copy | Files | Discovery in a fresh session |
+| --- | --- | --- | --- |
+| Codex 0.170.0 | `~/.agents/skills/evaluate-user-journeys` | 13 | Reported this path and the new description |
+| Claude Code 2.1.330 | `~/.claude/skills/evaluate-user-journeys` | 13 | Reported the new description; could not read its own path |
+| Antigravity CLI (`agy`) | `~/.gemini/config/skills/evaluate-user-journeys` | 13 | Reported this path and the new description |
+
+Both earlier copies matched commit `a1e9634` exactly before replacement, so no
+local edits were lost. Each new copy matched `git archive` of the source commit
+with no extra or missing files. Antigravity had no previous copy. In a separate
+fresh session, typing `/evaluate-user-journeys` in `agy` loaded the skill
+instructions. No evaluation task was run in any agent, so execution after this
+update remains unverified.

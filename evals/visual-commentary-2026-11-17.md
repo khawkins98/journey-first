@@ -53,9 +53,8 @@ location. The controller was Orca embedded Chromium. The new tab did not establi
 independent browser storage; this prototype has no saved review data transfer to
 test. Parent knows the fixture identity; the participant did not inspect it.
 
-Raw exact briefing, notes, report and captures remain in ignored
-`.eval-work/visual-commentary-2026-11-17/trial/`. The coordinator closed only its
-owned tab; the parent stopped its own static server afterward. No target repository
+Raw exact briefing, notes, report and captures remain in ignored local storage.
+No target repository
 or production app was changed. The original fixture is included for future probes.
 
 Structural/link and platform skill checks passed, as did fixture JavaScript syntax.

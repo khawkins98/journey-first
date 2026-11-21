@@ -109,13 +109,10 @@ that discussion.
 ## Evidence and remaining work
 
 Raw setup, frozen notes, screenshots, diagnosis and the compact report remain in
-ignored `.eval-work/mangrove-2026-11-17/`. Entry artifacts are `setup.md`,
-`desktop/first-attempt-frozen.md`, `mobile/first-attempt-frozen.txt`, `diagnosis.md`
-and `report.md`. No app source, screenshots or participant transcript copies are
+ignored local storage. No app source, screenshots or participant transcript copies are
 distributed with this summary.
 
-Owned browser sessions, the preflight tab and the owned server were closed. The
-source checkout remained clean. The local link, structural and platform skill
+The source checkout remained clean. The local link, structural and platform skill
 checks cover the resulting guidance; it has not yet been retried as a fresh
 visual session. No broad component tests ran because there were no product changes.
 Actual destination content, screen readers, touch hardware and representative

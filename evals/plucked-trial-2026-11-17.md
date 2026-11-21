@@ -77,11 +77,9 @@ separate from that discussion.
 
 ## Evidence and next check
 
-Raw notes, process log, screenshots and the local build remain in ignored
-`.eval-work/plucked-2026-11-17/`. They are not distributed with the skill. This
-record includes no application code, source delivery, user settings or transcript
-copy. Local artifact names include `report.md`, `study-brief.md`, `process-log.md`
-and `participant/session-notes.md`.
+Raw notes, process log, screenshots and the local build remain in ignored local
+storage. This record includes no application code, source delivery, user settings
+or transcript copy.
 
 Structural and platform checks cover the clarified skill; these instructions
 have not yet been visually retried. The next useful run should choose an authorized

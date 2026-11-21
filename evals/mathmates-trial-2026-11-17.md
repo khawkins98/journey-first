@@ -71,11 +71,9 @@ This timing clarification has not yet been retried separately.
 
 ## Evidence and limits
 
-Raw `study-brief.md`, `participant-notes.md`, `report.md` and numbered images remain
-in ignored `.eval-work/mathmates-2026-11-17/`. The participant notes include the
-exact original brief and frozen action/evidence table. No artwork, source code or
-transcript copies are distributed here. Only owned browser/server resources were
-closed; the source checkout stayed clean.
+Raw notes, the exact original brief, the frozen action and evidence table and
+images remain in ignored local storage. No artwork, source code or transcript
+copies are distributed here. The source checkout stayed clean.
 
 No movement, wrong answer, life loss, impostor encounter, air depletion, mission
 completion, unlock, persistence, restart, mobile/touch or broad accessibility

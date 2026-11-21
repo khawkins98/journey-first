@@ -83,13 +83,12 @@ focus/verification guidance, rather than a reason to accumulate more generic rul
 
 ## Evidence and remaining work
 
-Raw `study-brief.md`, `visual-participant-notes.md`, `report.md`, `verification.md`,
-original PDFs and renders remain in ignored `.eval-work/block-wrap-2026-11-17/`.
+Raw notes, reports, original PDFs and renders remain in ignored local storage.
 No application code, transcripts or protected artwork are copied into this summary.
 The original and fallback viewport heights were not recorded; screenshot width
 alone does not establish exact viewport equivalence.
 
-The source stayed clean, and only owned browsers/server were closed. Structural,
+The source stayed clean. Structural,
 link and platform checks cover the skill clarification. No product regression
 suite ran because the application was unchanged. Native paper selection, responsive
 and touch use, keyboard/accessibility coverage, uploads, physical printing and

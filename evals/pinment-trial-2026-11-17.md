@@ -110,13 +110,10 @@ needed. Tool setup and recovery remained the main sources of overhead.
 ## Evidence and limits
 
 Raw reports, frozen attempts, screenshots, fixture and original artifacts remain
-in ignored `.eval-work/pinment-2026-11-17/`. Entry files include `report.md`,
-`setup-process.md`, `artifact-verification.json`, `author/attempt-notes.txt`,
-`recipient/first-pass-notes.txt` and `recipient/assisted-continuation-notes.txt`.
-Decoded verification copies are separate from original downloads. No raw payloads,
+in ignored local storage. Decoded verification copies are separate from original downloads. No raw payloads,
 app source or transcript copies are included in this summary.
 
-Owned browser sessions and servers were closed after verification. Structural,
+Structural,
 link and platform checks cover the refined skill, which has not yet been retried
 in a new visual study. Native import, production click-through, another recipient
 reimport of the returned review, strict CSP, PDF, extensions and human learnability

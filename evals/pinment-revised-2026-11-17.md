@@ -63,13 +63,11 @@ that ordinary planning choice. No further skill changes were justified by this r
 
 ## Evidence and limits
 
-Raw files remain in ignored `.eval-work/pinment-revised-2026-11-17/`, including
-`study.md`, `report.md`, `skill-assessment.md`, `sender-notes.md`,
-`recipient-notes.md`, `sender-return-verification.md`, actual URL artifacts and
-screenshots. Diagnostic decoded copies remain separate from the originals. This
+Raw notes, reports, actual URL artifacts and screenshots remain in ignored local
+storage. Diagnostic decoded copies remain separate from the originals. This
 summary contains no raw payloads, application code or transcript copies.
 
-The source checkout stayed clean and only owned browsers/servers were closed.
+The source checkout stayed clean.
 Unassisted browser setup, production click-through, cross-machine sharing,
 JSON/PDF routes, strict CSP, extensions, changed DOM, touch hardware, screen readers
 and representative users remain untested. Structural/link checks cover this

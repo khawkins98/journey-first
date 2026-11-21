@@ -90,10 +90,8 @@ PDF layout recipe was added. The actual product findings stay in their own track
 
 ## Evidence and limits
 
-Raw notes, input and exported files, JSON and renders remain in ignored
-`.eval-work/pdf-signal-2026-11-17/`. Entry files include `TRIAL-NOTES.md`,
-`fix-list-original.pdf`, `full-report-original.pdf` and `report-original.json`.
-No transcript, PDF, screenshot, credential or app source is redistributed here.
+Raw notes, input and exported files, JSON and renders remain in ignored local
+storage. No transcript, PDF, screenshot, credential or app source is redistributed here.
 
 The source commit stayed unchanged and only the preexisting untracked guide
 remained. No app tests ran because there were no behaviour changes. Structural,

@@ -25,9 +25,9 @@ same kind of evidence on an original fixture.
 | Withheld by design | Presenter narration, the source outline and the SVG sources |
 | Participant | Fresh Claude general-purpose subagent, Opus 5.5 |
 | Participant access | Page images copied to a session scratchpad outside the checkout; told not to search the filesystem or open other files; it made three image reads and no other tool calls |
-| Brief | Revised participant brief with the interaction paragraphs omitted, a profile and four questions without intended answers; summary in `.eval-work/evening-hours/brief-sent.md`, exact text in the session transcript |
+| Brief | Revised participant brief with the interaction paragraphs omitted, a profile and four questions without intended answers |
 | Stop rule | One ordered pass with recorded lookbacks |
-| Evidence | Ignored `.eval-work/evening-hours/` and the session transcript |
+| Evidence | Ignored local storage and the coordinating session transcript |
 
 ## Comprehension
 

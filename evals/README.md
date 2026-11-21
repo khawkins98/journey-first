@@ -39,71 +39,26 @@ development check, not a controlled estimate of skill effectiveness.
 
 ## Execution records
 
-The [initial maintainer checks](initial-checks-2026-11-17.md) record structural
-and fixture execution checks. The [Plucked native-app trial](plucked-trial-2026-11-17.md)
-records a fresh participant's visual attempt, setup interventions, partial
-outcomes and resulting protocol clarifications. The [Mangrove menu trial](mangrove-trial-2026-11-17.md)
-records desktop and emulated-mobile attempts, discovery friction, an incomplete
-keyboard goal and separate diagnosis. The synthetic Parcel Desk trial remains
-unexecuted.
+Add a dated record after each run, preserving its conditions and limitations. Do
+not replace an original failed attempt with the transcript of a successful
+retest. The synthetic Parcel Desk trial remains unexecuted.
 
-The [Pinment persistence and handoff trial](pinment-trial-2026-11-17.md) records
-draft recovery, isolated recipient reconstruction and actual returned-artifact
-checks, with explicit technical and task assistance. No product issue was justified
-in that initial trial.
-
-The [revised-guidance Pinment application](pinment-revised-2026-11-17.md) uses a
-fresh coordinator with an outcome-level brief and no earlier procedure. It records
-a complete setup-assisted return loop, independent artifact checks and a separately
-reproduced reply-author finding tracked in Pinment.
-
-The [Block Wrap Printer trial](block-wrap-trial-2026-11-17.md) adds dimension
-planning and actual PDF inspection. It preserves a nonvisual first attempt,
-assisted visual continuation and unresolved paper-selection behaviour, and informs
-an explicit screenshot preflight for visual work.
-
-The [PDF Signal Check trial](pdf-signal-trial-2026-11-17.md) checks diagnostic
-evidence and recipient actionability. It records three tracked product findings
-and a conditional semantic-completeness check for exported handoffs.
-
-The [PDF repair and recipient retest](pdf-handoff-retest-2026-11-17.md) closes the
-confirmed evidence-loss finding with a focused product repair and a fresh
-artifact-only recipient. It records the changed application base, successful
-sequence recovery, independent code review and limits of that evidence.
-
-The [visual commentary delegation check](visual-commentary-2026-11-17.md) tests
-whether a coordinator forwards screenshot-viewing instructions and a fresh
-participant grounds commentary in rendered state. Its
-[repeatable scenario](scenarios/visual-commentary.md) includes an original tiny
-fixture and separate maintainer expectations.
-
-The [MathMates canvas trial](mathmates-trial-2026-11-17.md) applies the visual
-delegation loop to a real game, verifies one scoring action and pause/recovery,
-and separates observer/controller timing from claims about human difficulty.
-
-The [syndicated search trials](syndicated-search-trial-2026-11-17.md) separate
-captured-response limits, informed mobile recovery and a partial fresh live-backed
-attempt. They inform a narrow covered-control recovery cue, without turning
-automation interception into a product defect.
-
-The [live search retrial](search-retrial-2026-11-17.md) records a fresh successful
-query, link inspection and reset, with filter recovery evaluated separately.
-It distinguishes revised task clarity from evidence about the recovery cue.
-
-The [Evening Hours static artifact trial](evening-hours-trial-2026-11-19.md) applies
-the static artifact mode to a synthetic generated deck. A fresh participant read
-page images against withheld comprehension questions; the coordinator's source
-comparison found the changed duration and fabricated citation the reader accepted.
-Its [scenario](scenarios/evening-hours.md) separates the
-[maintainer inspection](maintainer/evening-hours.md).
-
-Add dated execution records after runs, preserving their conditions and limitations. Do not replace
-the original failed attempt with the transcript of a successful retest.
-
-The [installed-skill checks](installation-2026-11-18.md) verify complete copies,
-native discovery, Codex invocation and selected removal. They distinguish Claude's
-successful discovery from its usage-limit-blocked task attempt, and record the
-local-source update limitation of the optional installer.
+| Record | What it checked | Main result |
+| --- | --- | --- |
+| [Initial maintainer checks](initial-checks-2026-11-17.md) | Structure, validator and a stubbed fixture run | Passed; no visual or participant session |
+| [Plucked native app](plucked-trial-2026-11-17.md) | Fresh visual participant on a native app | Partial outcomes and setup interventions; protocol clarifications |
+| [Mangrove menu](mangrove-trial-2026-11-17.md) | Desktop and emulated-mobile menu navigation | Discovery friction and an incomplete keyboard goal, diagnosed separately |
+| [Pinment handoff](pinment-trial-2026-11-17.md) | Draft recovery, recipient reconstruction and returned artifact | Assisted same-machine exchange with content preserved; no product issue justified |
+| [Pinment revised guidance](pinment-revised-2026-11-17.md) | Fresh coordinator with an outcome-level brief | Complete setup-assisted return loop; reply-author finding tracked in Pinment |
+| [Block Wrap Printer](block-wrap-trial-2026-11-17.md) | Dimension planning and actual PDF output | Nonvisual first attempt, unresolved paper selection; led to the screenshot preflight |
+| [PDF Signal Check](pdf-signal-trial-2026-11-17.md) | Diagnostic evidence and recipient actionability | Three tracked product findings; semantic-completeness check for exports |
+| [PDF repair and retest](pdf-handoff-retest-2026-11-17.md) | Repair of a confirmed evidence-loss finding | Fresh recipient recovered the sequence; independent code review |
+| [Visual commentary](visual-commentary-2026-11-17.md) | Whether screenshot-viewing instructions reach the participant | Commentary grounded in viewed images; [repeatable scenario](scenarios/visual-commentary.md) |
+| [MathMates canvas game](mathmates-trial-2026-11-17.md) | Visual delegation on a real game | One scoring action and pause recovery; controller timing kept apart from human difficulty |
+| [Syndicated search](syndicated-search-trial-2026-11-17.md) | Captured and live-backed search, mobile recovery | Covered-control recovery cue; interception not treated as a product defect |
+| [Live search retrial](search-retrial-2026-11-17.md) | Fresh query, link inspection and reset | Success; filter recovery evaluated separately |
+| [Evening Hours deck](evening-hours-trial-2026-11-19.md) | Static artifact mode on a synthetic generated deck | Reader missed the changed duration and fabricated citation; the source comparison found them; [scenario](scenarios/evening-hours.md) |
+| [Installed-skill checks](installation-2026-11-18.md) | Copy, discovery, invocation and removal | Commands verified; Claude task execution blocked by a usage limit |
 
 ## Current decision
 

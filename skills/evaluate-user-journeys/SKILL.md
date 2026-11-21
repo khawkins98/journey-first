@@ -1,6 +1,6 @@
 ---
 name: evaluate-user-journeys
-description: Review application flows against user tasks, run visual agent walkthroughs, reproduce UX findings and verify requested improvements. Use for cognitive walkthroughs, exploratory UX evaluation, journey-level usability reviews or reader-comprehension reviews of decks and documents, scaled to the requested scope.
+description: Walk through an application, document or deck as its intended user would, to test whether they can complete a task or understand and act on it. Use for cognitive walkthroughs, exploratory UX evaluation, simulated-participant sessions and reader-comprehension reviews, then reproduce findings and verify requested fixes. Not a human usability study or journey mapping.
 license: See LICENSING.md for CC-BY-4.0 prose and MIT code and configuration.
 ---
 

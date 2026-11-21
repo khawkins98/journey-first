@@ -114,3 +114,9 @@ shows a gap. Avoid further protocol expansion without such evidence. The next
 useful calibration is an intended editor using the revised handoff, rather than
 another unrelated repository trial. Human validation and controlled comparisons
 remain proposed, not completed or implied by agent success.
+
+Record in execution records whether the skill loaded when it should, and any case
+where it loaded for unrelated work such as journey mapping. Repeated misses for
+document reviews, or diverging app and document instructions, would justify a
+separate reader-comprehension skill. The name stays `evaluate-user-journeys`
+because a rename requires every copied installation to be removed and replaced.

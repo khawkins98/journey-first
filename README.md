@@ -7,6 +7,13 @@ I made this because individual screen fixes kept arriving before we had checked
 whether someone could complete the whole task. Journey First brings task analysis,
 cognitive walkthroughs and visual agent sessions into a repeatable process.
 
+It adapts two established methods. In think-aloud usability testing, a person
+works through a task and says what they expect and see. In a cognitive
+walkthrough, a reviewer checks each step for whether the user would notice the
+action, connect it to their goal and recognize progress. Here a blinded agent
+stands in for the participant, so its narration suggests problems to reproduce
+rather than measuring what people think.
+
 The foundations belong to their authors. This project contributes the evaluation
 protocol, agent briefings and evidence templates. See the [sources](SOURCES.md).
 

@@ -191,13 +191,13 @@ can install the package from your authenticated checkout. Run this from the targ
 repository and select your agent; add `-g` for personal scope:
 
 ```sh
-npx skills@1.9.0 add /absolute/path/to/journey-first --skill evaluate-user-journeys
+npx skills@1.12.2 add /absolute/path/to/journey-first --skill evaluate-user-journeys
 ```
 
 For a local-path CLI installation, review and update the checkout, back up any
 installed edits, then repeat the same `add` command to refresh the package. The
 CLI's update checker does not track updates for local sources. Use
-`npx skills@1.9.0 remove evaluate-user-journeys` to remove its CLI-managed
+`npx skills@1.12.2 remove evaluate-user-journeys` to remove its CLI-managed
 installation. Match the original project or personal scope and review the selected
 installation before changing it. Manual copies are managed separately. See the
 [CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
